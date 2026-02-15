@@ -1,47 +1,36 @@
-🚨 Fraud Detection System (Machine Learning)
+# 💳 Credit Card Fraud Detection System
 
-A machine learning–based fraud detection system that analyzes financial transaction datasets and identifies fraudulent transactions using supervised learning models. The system allows users to upload transaction data, generates fraud predictions, and visualizes results through an interactive Streamlit web application.
+A machine learning–based system that detects fraudulent credit card transactions using supervised learning models. The project includes model training, saving trained models, and a Streamlit web application for making predictions on uploaded transaction datasets.
 
-📌 Features
+---
 
-Upload CSV transaction dataset
+## 🚀 Features
 
-Data preprocessing and scaling
+* Upload CSV transaction dataset
+* Data preprocessing and scaling
+* Fraud prediction using trained ML models
+* Visualization of fraud vs non-fraud transactions
+* Download predictions as CSV
 
-Fraud prediction using trained ML models
+---
 
-Visualization of fraud vs non-fraud transactions
+## 🧠 Models Used
 
-Download predictions as CSV
+* Random Forest Classifier
+* XGBoost Classifier
 
-Simple and interactive UI using Streamlit
+---
 
-🧠 Machine Learning Models Used
+## 🛠 Tech Stack
 
-Random Forest Classifier
+Python, Pandas, NumPy, Scikit-learn, XGBoost, Streamlit, Matplotlib, Joblib
 
-XGBoost Classifier
+---
 
-🛠 Tech Stack
+## 📁 Project Structure
 
-Python
-
-Pandas
-
-NumPy
-
-Scikit-learn
-
-XGBoost
-
-Streamlit
-
-Matplotlib
-
-Joblib
-
-📂 Project Structure
-Fraud Detection/
+```
+credit-card-fraud-detection/
 │
 ├── app.py
 ├── models/
@@ -50,49 +39,63 @@ Fraud Detection/
 │   └── scaler.pkl
 │
 ├── notebooks/
-│   └── training.ipynb
+│   └── fraud_detect_.ipynb
 │
 ├── data/        (ignored in GitHub)
+├── requirements.txt
 ├── .gitignore
 └── README.md
+```
 
-▶ How to Run the Application
-1. Clone Repository
-git clone https://github.com/your-username/fraud-detection-ml.git
-cd fraud-detection-ml
+---
 
-2. Install Dependencies
-pip install pandas numpy scikit-learn xgboost streamlit matplotlib joblib
+## ▶ How to Run the Project
 
-3. Run Streamlit App
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Moukthik-anand/credit-card-fraud-detection.git
+cd credit-card-fraud-detection
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run Streamlit App
+
+```bash
 streamlit run app.py
+```
 
-📊 Input Dataset
+---
 
-Dataset should be in CSV format
+## 📊 Dataset
 
-Place dataset inside the data/ folder
+* Dataset should be in CSV format
+* Place dataset inside the `data/` folder
+* Dataset is not included in this repository due to size
 
-Dataset is not included in this repository due to size
+---
 
-📈 Output
+## 📈 Output
 
-Fraud prediction for each transaction
+* Fraud prediction for each transaction
+* Charts showing fraud distribution
+* Downloadable CSV with predictions
 
-Visualization charts
+---
 
-Downloadable CSV with predictions
+## 🔮 Future Improvements
 
-🚀 Future Improvements
+* Add deep learning model
+* Deploy to Streamlit Cloud
+* Add real-time prediction API
 
-Add deep learning model
+---
 
-Real-time prediction API
+## 👤 Author
 
-Model performance dashboard
-
-Authentication system
-
-👤 Author
-
-Manga Moukthik Anand
+M.Moukthik Anand
